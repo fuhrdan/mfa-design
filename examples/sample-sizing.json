@@ -1,0 +1,41 @@
+{
+  "required_N": 889.6443230520999,
+  "design_N": 1334.46648457815,
+  "module_target_N": 222.41108076302498,
+  "module_design_N": 333.6166211445375,
+  "ideal_gap_B_mT": 94.57103268309326,
+  "cushion_pressure_Pa": 3558.5772922083997,
+  "flow_m3_s": 0.21799733688449308,
+  "air": {
+    "power_W": 52162.477998861046,
+    "nominal_Wh": 10867.182916429385,
+    "battery_kg": 60.37323842460769
+  },
+  "cushion": {
+    "power_W": 1193.477496613941,
+    "nominal_Wh": 248.64114512790437,
+    "battery_kg": 1.3813396951550243
+  },
+  "magnetic_target": {
+    "power_W": 2965.481076840333,
+    "nominal_Wh": 617.8085576750694,
+    "battery_kg": 3.432269764861497
+  },
+  "budget": {
+    "power_W": 3000.0,
+    "nominal_Wh": 625.0,
+    "battery_kg": 3.4722222222222223
+  },
+  "required_efficiency": 0.29654810768403334,
+  "battery_feedback_fraction": 0.037834297839506176,
+  "self_consistent_mass_kg": 77.94915141081349,
+  "module_projection": {
+    "lift_N": 0.020423172993901676,
+    "dc_W": 18.169518394575807,
+    "hover_fraction": 2.295655967750793e-05,
+    "efficiency": 0.001124034911128886,
+    "power_if_same_efficiency_W": 791473.9250924299,
+    "assembly_kg": 2.0,
+    "passes_screen": false
+  }
+}

@@ -1,0 +1,3514 @@
+{
+  "objective": "efficiency",
+  "rows": [
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          1.46,
+          3.34,
+          1.92,
+          1.94,
+          1.1
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 200.0,
+        "phase": 180.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.009931536072094585,
+        "thrust_N": -2.484589746078123e-06,
+        "plate_W": 0.1757181356658275,
+        "copper_W": 4.0,
+        "modeled_W": 4.175718135665828,
+        "lift_per_W": 0.0023784019297823076,
+        "thrust_per_W": -5.950089698001011e-07,
+        "equivalent_g": 1.012734835248998,
+        "weight_ratio": 0.002025469670497996,
+        "max_B_mT": 32.533591264985844,
+        "core_peak_bound_T": 0.04600944599964584,
+        "skin_mm": 7.117625434171771,
+        "mesh_cells": 8432,
+        "residual": 2.1077526238109988e-14,
+        "energy_error_W": -2.7755575615628914e-17,
+        "net_plate_current_A": 5.963374150388733e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 4.214792417569116,
+        "total_apparent_VA": 7.8099653389900485,
+        "total_reactive_var": 6.588340244038348,
+        "terminal_real_W": 4.175718135665828,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.639686817406475,
+        "dc_A": 0.09666014202930157,
+        "driver_loss_W": 0.4639686817406477,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 4.214792417569116,
+        "lift_per_dc_W": 0.002140561736804077,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.002140561736804077,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          4.31,
+          4.23,
+          2.11,
+          0.35,
+          4.79
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 200.0,
+        "phase": 60.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.007268633491235243,
+        "thrust_N": -0.0016195667409595225,
+        "plate_W": 0.12680228639098107,
+        "copper_W": 4.0,
+        "modeled_W": 4.126802286390981,
+        "lift_per_W": 0.0017613234138221564,
+        "thrust_per_W": -0.00039245077146060343,
+        "equivalent_g": 0.7411943417206939,
+        "weight_ratio": 0.0014823886834413877,
+        "max_B_mT": 20.679026386548173,
+        "core_peak_bound_T": 0.029244559572527525,
+        "skin_mm": 7.117625434171771,
+        "mesh_cells": 8432,
+        "residual": 1.6683095694016574e-14,
+        "energy_error_W": 2.7755575615628914e-17,
+        "net_plate_current_A": 3.839941346661803e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 3.3293865392972903,
+        "total_apparent_VA": 5.723250120697414,
+        "total_reactive_var": 3.9201900811066004,
+        "terminal_real_W": 4.126802286390982,
+        "terminal_energy_error_W": 8.881784197001252e-16
+      },
+      "engineering": {
+        "dc_W": 4.5853358737677565,
+        "dc_A": 0.09552783070349492,
+        "driver_loss_W": 0.45853358737677585,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 3.3293865392972903,
+        "lift_per_dc_W": 0.0015851910724399407,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0015851910724399407,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "convex",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.00557754030302135,
+        "thrust_N": -0.0038925523984210944,
+        "plate_W": 0.09607014221195534,
+        "copper_W": 4.0,
+        "modeled_W": 4.096070142211955,
+        "lift_per_W": 0.00136168085735206,
+        "thrust_per_W": -0.0009503139016850533,
+        "equivalent_g": 0.5687508275528698,
+        "weight_ratio": 0.0011375016551057396,
+        "max_B_mT": 19.102735761353742,
+        "core_peak_bound_T": 0.027015347992135993,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.143114240055573e-14,
+        "energy_error_W": -2.7755575615628914e-17,
+        "net_plate_current_A": 5.015325552909173e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.6552088533149756,
+        "total_apparent_VA": 4.816647155534853,
+        "total_reactive_var": 2.523479805337678,
+        "terminal_real_W": 4.096070142211955,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.551189046902173,
+        "dc_A": 0.0948164384771286,
+        "driver_loss_W": 0.45511890469021743,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.6552088533149756,
+        "lift_per_dc_W": 0.001225512771616854,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.001225512771616854,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Curved shoe is stair-stepped on this mesh; refine for geometry comparisons.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "asymmetric",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.005265834976705676,
+        "thrust_N": -0.003651591742721041,
+        "plate_W": 0.09084057260915514,
+        "copper_W": 4.0,
+        "modeled_W": 4.090840572609155,
+        "lift_per_W": 0.0012872256650537483,
+        "thrust_per_W": -0.0008926262654112773,
+        "equivalent_g": 0.5369657300613029,
+        "weight_ratio": 0.0010739314601226058,
+        "max_B_mT": 21.307463671423154,
+        "core_peak_bound_T": 0.030133304103898646,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.0485344121060007e-14,
+        "energy_error_W": -2.7755575615628914e-17,
+        "net_plate_current_A": 7.273861836555092e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.659441710373972,
+        "total_apparent_VA": 4.8215109884830625,
+        "total_reactive_var": 2.5403632755558205,
+        "terminal_real_W": 4.090840572609155,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.545378414010172,
+        "dc_A": 0.09469538362521192,
+        "driver_loss_W": 0.4545378414010174,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.659441710373972,
+        "lift_per_dc_W": 0.0011585030985483734,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0011585030985483734,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Curved shoe is stair-stepped on this mesh; refine for geometry comparisons.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "flat",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.005105793248475419,
+        "thrust_N": -0.0032401298490177715,
+        "plate_W": 0.08814163877955658,
+        "copper_W": 4.0,
+        "modeled_W": 4.088141638779557,
+        "lift_per_W": 0.0012489276790320955,
+        "thrust_per_W": -0.0007925679037835528,
+        "equivalent_g": 0.5206460155583629,
+        "weight_ratio": 0.0010412920311167258,
+        "max_B_mT": 19.965271893894748,
+        "core_peak_bound_T": 0.02823515828881232,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.1220719739983137e-14,
+        "energy_error_W": -5.551115123125783e-17,
+        "net_plate_current_A": 3.357931296773245e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.691206870715783,
+        "total_apparent_VA": 4.862995620366032,
+        "total_reactive_var": 2.6208778080017154,
+        "terminal_real_W": 4.088141638779557,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.542379598643952,
+        "dc_A": 0.09463290830508232,
+        "driver_loss_W": 0.45423795986439536,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.691206870715783,
+        "lift_per_dc_W": 0.001124034911128886,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.001124034911128886,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "flat",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.005105793248475419,
+        "thrust_N": -0.0032401298490177715,
+        "plate_W": 0.08814163877955658,
+        "copper_W": 4.0,
+        "modeled_W": 4.088141638779557,
+        "lift_per_W": 0.0012489276790320955,
+        "thrust_per_W": -0.0007925679037835528,
+        "equivalent_g": 0.5206460155583629,
+        "weight_ratio": 0.0010412920311167258,
+        "max_B_mT": 19.965271893894748,
+        "core_peak_bound_T": 0.02823515828881232,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.1220719739983137e-14,
+        "energy_error_W": -5.551115123125783e-17,
+        "net_plate_current_A": 3.357931296773245e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.691206870715783,
+        "total_apparent_VA": 4.862995620366032,
+        "total_reactive_var": 2.6208778080017154,
+        "terminal_real_W": 4.088141638779557,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.542379598643952,
+        "dc_A": 0.09463290830508232,
+        "driver_loss_W": 0.45423795986439536,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.691206870715783,
+        "lift_per_dc_W": 0.001124034911128886,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.001124034911128886,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          4.92,
+          3.4,
+          3.2,
+          0.9,
+          3.83
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 120.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.004995535437724685,
+        "thrust_N": -0.004046289385256467,
+        "plate_W": 0.08647855037308846,
+        "copper_W": 4.0,
+        "modeled_W": 4.086478550373088,
+        "lift_per_W": 0.0012224548290529023,
+        "thrust_per_W": -0.0009901653307068132,
+        "equivalent_g": 0.5094028478353654,
+        "weight_ratio": 0.0010188056956707307,
+        "max_B_mT": 27.659182845065732,
+        "core_peak_bound_T": 0.03911599150364921,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.143967020712593e-14,
+        "energy_error_W": -4.163336342344337e-17,
+        "net_plate_current_A": 5.890201144234052e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.6419710566554087,
+        "total_apparent_VA": 5.013166456438876,
+        "total_reactive_var": 2.8931110530823827,
+        "terminal_real_W": 4.086478550373088,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.540531722636764,
+        "dc_A": 0.09459441088826592,
+        "driver_loss_W": 0.45405317226367664,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.6419710566554087,
+        "lift_per_dc_W": 0.001100209346147612,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.001100209346147612,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "concave",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.004852707357444881,
+        "thrust_N": -0.0033508672221430782,
+        "plate_W": 0.08375270596169439,
+        "copper_W": 4.0,
+        "modeled_W": 4.083752705961694,
+        "lift_per_W": 0.0011882960861857828,
+        "thrust_per_W": -0.0008205362722505925,
+        "equivalent_g": 0.49483843692238244,
+        "weight_ratio": 0.0009896768738447649,
+        "max_B_mT": 27.788524181316024,
+        "core_peak_bound_T": 0.03929890777554983,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.2553139212913813e-14,
+        "energy_error_W": -1.3877787807814457e-17,
+        "net_plate_current_A": 9.219623111758069e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.6800244968754336,
+        "total_apparent_VA": 4.845127438693892,
+        "total_reactive_var": 2.5952896607540836,
+        "terminal_real_W": 4.083752705961694,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.537503006624104,
+        "dc_A": 0.09453131263800217,
+        "driver_loss_W": 0.4537503006624107,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.6800244968754336,
+        "lift_per_dc_W": 0.0010694664775672048,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0010694664775672048,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Curved shoe is stair-stepped on this mesh; refine for geometry comparisons.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          2.22,
+          0.16,
+          1.15,
+          2.65,
+          0.14
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 180.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.004625151493478276,
+        "thrust_N": 1.141737911757833e-05,
+        "plate_W": 0.08159266890031873,
+        "copper_W": 4.0,
+        "modeled_W": 4.081592668900319,
+        "lift_per_W": 0.001133173216602333,
+        "thrust_per_W": 2.797285286347413e-06,
+        "equivalent_g": 0.47163419653788763,
+        "weight_ratio": 0.0009432683930757753,
+        "max_B_mT": 28.125498436690485,
+        "core_peak_bound_T": 0.039775461337670966,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.3419487436723372e-14,
+        "energy_error_W": -5.551115123125783e-17,
+        "net_plate_current_A": 5.890201144234052e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.7879271585720793,
+        "total_apparent_VA": 5.333618182932445,
+        "total_reactive_var": 3.42068969771256,
+        "terminal_real_W": 4.081592668900319,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.535102965444799,
+        "dc_A": 0.09448131178009998,
+        "driver_loss_W": 0.45351029654448005,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.7879271585720793,
+        "lift_per_dc_W": 0.0010198558949420997,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0010198558949420997,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          0.41,
+          1.54,
+          3.3,
+          4.65,
+          1.9
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 180.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.0041732808682845976,
+        "thrust_N": 0.00017044364289123262,
+        "plate_W": 0.07370991224193305,
+        "copper_W": 4.0,
+        "modeled_W": 4.073709912241933,
+        "lift_per_W": 0.001024442328537789,
+        "thrust_per_W": 4.183990675895485e-05,
+        "equivalent_g": 0.42555621627004103,
+        "weight_ratio": 0.0008511124325400821,
+        "max_B_mT": 32.18749497103169,
+        "core_peak_bound_T": 0.0455199919268488,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 8432,
+        "residual": 2.253459664370321e-14,
+        "energy_error_W": -1.3877787807814457e-17,
+        "net_plate_current_A": 2.08250058582033e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.7679398434010944,
+        "total_apparent_VA": 5.30112073858964,
+        "total_reactive_var": 3.3797021714926907,
+        "terminal_real_W": 4.073709912241933,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.52634434693548,
+        "dc_A": 0.09429884056115584,
+        "driver_loss_W": 0.4526344346935483,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.7679398434010944,
+        "lift_per_dc_W": 0.0009219980956840102,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0009219980956840102,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          1.99,
+          5.19,
+          3.36,
+          2.92,
+          3.59
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 60.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.002012125552406423,
+        "thrust_N": -0.0029615050782498655,
+        "plate_W": 0.03484032228283784,
+        "copper_W": 4.0,
+        "modeled_W": 4.034840322282838,
+        "lift_per_W": 0.0004986877773809894,
+        "thrust_per_W": -0.00073398321660826,
+        "equivalent_g": 0.20517970483359999,
+        "weight_ratio": 0.00041035940966719996,
+        "max_B_mT": 18.661450055034514,
+        "core_peak_bound_T": 0.02639127576137795,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 1.8500320693243017e-14,
+        "energy_error_W": 0.0,
+        "net_plate_current_A": 9.371252636191487e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.2053040858191766,
+        "total_apparent_VA": 4.146076572733624,
+        "total_reactive_var": 0.9514125424389855,
+        "terminal_real_W": 4.034840322282838,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.483155913647598,
+        "dc_A": 0.09339908153432495,
+        "driver_loss_W": 0.44831559136475996,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.2053040858191766,
+        "lift_per_dc_W": 0.0004488189996428904,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0004488189996428904,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          3.67,
+          1.79,
+          0.82,
+          5.03,
+          1.77
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 120.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.0019761315723177244,
+        "thrust_N": -0.00349868626025897,
+        "plate_W": 0.03396983238141555,
+        "copper_W": 4.0,
+        "modeled_W": 4.033969832381415,
+        "lift_per_W": 0.0004898726699577558,
+        "thrust_per_W": -0.0008673060051600719,
+        "equivalent_g": 0.20150934032699488,
+        "weight_ratio": 0.00040301868065398976,
+        "max_B_mT": 22.874494853592875,
+        "core_peak_bound_T": 0.03234942085438461,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 2.0503437555111038e-14,
+        "energy_error_W": 2.0816681711721685e-17,
+        "net_plate_current_A": 2.095475792884827e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.212005291328455,
+        "total_apparent_VA": 4.2587599668070215,
+        "total_reactive_var": 1.3618179213036923,
+        "terminal_real_W": 4.033969832381415,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.482188702646017,
+        "dc_A": 0.09337893130512535,
+        "driver_loss_W": 0.4482188702646019,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.212005291328455,
+        "lift_per_dc_W": 0.0004408854029619802,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0004408854029619802,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          3.41,
+          2.86,
+          1.16,
+          3.09,
+          4.25
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 60.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.0019566206391236195,
+        "thrust_N": -0.002787283050399506,
+        "plate_W": 0.033724640622891426,
+        "copper_W": 4.0,
+        "modeled_W": 4.033724640622891,
+        "lift_per_W": 0.0004850654949073263,
+        "thrust_per_W": -0.0006909948741491415,
+        "equivalent_g": 0.19951977883615912,
+        "weight_ratio": 0.0003990395576723182,
+        "max_B_mT": 17.939707385177527,
+        "core_peak_bound_T": 0.02537057748912283,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 1.8384876628064568e-14,
+        "energy_error_W": -4.163336342344337e-17,
+        "net_plate_current_A": 4.16500117164066e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.229840485838333,
+        "total_apparent_VA": 4.162102512950298,
+        "total_reactive_var": 1.0228143666964142,
+        "terminal_real_W": 4.033724640622891,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.481916267358768,
+        "dc_A": 0.09337325556997433,
+        "driver_loss_W": 0.448191626735877,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.229840485838333,
+        "lift_per_dc_W": 0.0004365589454165936,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0004365589454165936,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          0.37,
+          3.47,
+          4.06,
+          5.17,
+          4.49
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 120.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.0018561074020980086,
+        "thrust_N": -0.0032772422339975072,
+        "plate_W": 0.0319556052665799,
+        "copper_W": 4.0,
+        "modeled_W": 4.03195560526658,
+        "lift_per_W": 0.000460349166462434,
+        "thrust_per_W": -0.0008128170433515541,
+        "equivalent_g": 0.1892702810947682,
+        "weight_ratio": 0.0003785405621895364,
+        "max_B_mT": 33.282036305829536,
+        "core_peak_bound_T": 0.047067907127097866,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 1.9904576195137952e-14,
+        "energy_error_W": -6.938893903907228e-18,
+        "net_plate_current_A": 2.5076627764545866e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.2119604647939015,
+        "total_apparent_VA": 4.257502959696332,
+        "total_reactive_var": 1.3637145968692894,
+        "terminal_real_W": 4.03195560526658,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.479950672518422,
+        "dc_A": 0.09333230567746713,
+        "driver_loss_W": 0.4479950672518424,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.2119604647939015,
+        "lift_per_dc_W": 0.0004143142498161906,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0004143142498161906,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          0.51,
+          4.45,
+          3.17,
+          4.24,
+          3.83
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 120.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.001599399168765615,
+        "thrust_N": -0.0028408694022148007,
+        "plate_W": 0.027570012596080516,
+        "copper_W": 4.0,
+        "modeled_W": 4.0275700125960805,
+        "lift_per_W": 0.0003971126917132543,
+        "thrust_per_W": -0.0007053556842786305,
+        "equivalent_g": 0.1630933263413719,
+        "weight_ratio": 0.00032618665268274385,
+        "max_B_mT": 31.34596613383806,
+        "core_peak_bound_T": 0.04432989043216152,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 2.3256009328030837e-14,
+        "energy_error_W": 6.938893903907228e-18,
+        "net_plate_current_A": 6.922552710081686e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.23673559955682,
+        "total_apparent_VA": 4.292281109237875,
+        "total_reactive_var": 1.4795026843878862,
+        "terminal_real_W": 4.0275700125960805,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.475077791773423,
+        "dc_A": 0.09323078732861297,
+        "driver_loss_W": 0.44750777917734247,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.23673559955682,
+        "lift_per_dc_W": 0.0003574014225419289,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0003574014225419289,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          3.36,
+          0.13,
+          1.44,
+          1.17,
+          3.87
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 50.0,
+        "phase": 150.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 2.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.0014970628926637619,
+        "thrust_N": -0.00166473681255682,
+        "plate_W": 0.02618415752520531,
+        "copper_W": 4.0,
+        "modeled_W": 4.026184157525205,
+        "lift_per_W": 0.0003718316982261361,
+        "thrust_per_W": -0.0004134775627302881,
+        "equivalent_g": 0.1526579303496874,
+        "weight_ratio": 0.0003053158606993748,
+        "max_B_mT": 25.42996002355527,
+        "core_peak_bound_T": 0.03596339435591749,
+        "skin_mm": 14.235250868343542,
+        "mesh_cells": 8432,
+        "residual": 2.4683981306854512e-14,
+        "energy_error_W": 1.1102230246251565e-16,
+        "net_plate_current_A": 5.4504256279764815e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.2175723640754215,
+        "total_apparent_VA": 4.34269074985671,
+        "total_reactive_var": 1.6203475054652587,
+        "terminal_real_W": 4.026184157525206,
+        "terminal_energy_error_W": 8.881784197001252e-16
+      },
+      "engineering": {
+        "dc_W": 4.473537952805783,
+        "dc_A": 0.09319870735012048,
+        "driver_loss_W": 0.44735379528057856,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.2175723640754215,
+        "lift_per_dc_W": 0.0003346485284035225,
+        "flags": [
+          "Gap or plate under-resolved"
+        ],
+        "passes_screen": false,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0003346485284035225,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Plate thickness spans fewer than 3 cells; refine mesh.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ]
+    }
+  ],
+  "baseline": {
+    "settings": {
+      "coils": 4,
+      "pitch": 34.0,
+      "width": 24.0,
+      "shoe": 7.0,
+      "stem_height": 18.0,
+      "curve": 4.0,
+      "shape": "flat",
+      "custom_profile": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "gap": 4.0,
+      "plate_thickness": 4.0,
+      "plate_width": 180.0,
+      "depth": 60.0,
+      "mur": 100.0,
+      "turns": 150,
+      "current": 1.0,
+      "resistance": 2.0,
+      "frequency": 100.0,
+      "phase": 90.0,
+      "direction": 1,
+      "material": "6061 aluminum",
+      "conductivity": 25000000.0,
+      "mesh": 2.0,
+      "padding": 45.0,
+      "mass": 0.5
+    },
+    "metrics": {
+      "lift_N": 0.005105793248475419,
+      "thrust_N": -0.0032401298490177715,
+      "plate_W": 0.08814163877955658,
+      "copper_W": 4.0,
+      "modeled_W": 4.088141638779557,
+      "lift_per_W": 0.0012489276790320955,
+      "thrust_per_W": -0.0007925679037835528,
+      "equivalent_g": 0.5206460155583629,
+      "weight_ratio": 0.0010412920311167258,
+      "max_B_mT": 19.965271893894748,
+      "core_peak_bound_T": 0.02823515828881232,
+      "skin_mm": 10.065842420897408,
+      "mesh_cells": 8432,
+      "residual": 2.1220719739983137e-14,
+      "energy_error_W": -5.551115123125783e-17,
+      "net_plate_current_A": 3.357931296773245e-15,
+      "actual_plate_thickness_mm": 4.0,
+      "coil_peak_A": 1.0,
+      "max_coil_voltage_peak_V": 2.691206870715783,
+      "total_apparent_VA": 4.862995620366032,
+      "total_reactive_var": 2.6208778080017154,
+      "terminal_real_W": 4.088141638779557,
+      "terminal_energy_error_W": 0.0
+    },
+    "engineering": {
+      "dc_W": 4.542379598643952,
+      "dc_A": 0.09463290830508232,
+      "driver_loss_W": 0.45423795986439536,
+      "heat_W": 4.0,
+      "end_C": 35.375976601160644,
+      "steady_C": 37.0,
+      "time_constant_s": 300.0,
+      "voltage_limit_V": 40.8,
+      "voltage_peak_V": 2.691206870715783,
+      "lift_per_dc_W": 0.001124034911128886,
+      "flags": [
+        "Gap or plate under-resolved"
+      ],
+      "passes_screen": false,
+      "thermal_curve": [
+        {
+          "minutes": 0.0,
+          "temp_C": 25.0
+        },
+        {
+          "minutes": 0.5,
+          "temp_C": 26.141950983568485
+        },
+        {
+          "minutes": 1.0,
+          "temp_C": 27.175230963064216
+        },
+        {
+          "minutes": 1.5,
+          "temp_C": 28.110181351819385
+        },
+        {
+          "minutes": 2.0,
+          "temp_C": 28.95615944757233
+        },
+        {
+          "minutes": 2.5,
+          "temp_C": 29.721632083448398
+        },
+        {
+          "minutes": 3.0,
+          "temp_C": 30.414260366871684
+        },
+        {
+          "minutes": 3.5,
+          "temp_C": 31.040976354503087
+        },
+        {
+          "minutes": 4.0,
+          "temp_C": 31.60805243059334
+        },
+        {
+          "minutes": 4.5,
+          "temp_C": 32.12116408311281
+        },
+        {
+          "minutes": 5.0,
+          "temp_C": 32.585446705942694
+        },
+        {
+          "minutes": 5.5,
+          "temp_C": 33.00554699562305
+        },
+        {
+          "minutes": 6.0,
+          "temp_C": 33.385669457053574
+        },
+        {
+          "minutes": 6.5,
+          "temp_C": 33.72961848359185
+        },
+        {
+          "minutes": 7.0,
+          "temp_C": 34.04083643270072
+        },
+        {
+          "minutes": 7.5,
+          "temp_C": 34.322438078218845
+        },
+        {
+          "minutes": 8.0,
+          "temp_C": 34.577241784064135
+        },
+        {
+          "minutes": 8.5,
+          "temp_C": 34.807797711367186
+        },
+        {
+          "minutes": 9.0,
+          "temp_C": 35.016413341340964
+        },
+        {
+          "minutes": 9.5,
+          "temp_C": 35.20517656932838
+        },
+        {
+          "minutes": 10.0,
+          "temp_C": 35.375976601160644
+        }
+      ]
+    },
+    "score": 0.001124034911128886,
+    "warnings": [
+      "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+      "Plate thickness spans fewer than 3 cells; refine mesh.",
+      "Outer boundary may influence force. Repeat with increased padding."
+    ]
+  },
+  "refined": [
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          1.46,
+          3.34,
+          1.92,
+          1.94,
+          1.1
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 200.0,
+        "phase": 180.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 1.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.010464780545998533,
+        "thrust_N": -0.00010500031963993135,
+        "plate_W": 0.18987141398953206,
+        "copper_W": 4.0,
+        "modeled_W": 4.189871413989532,
+        "lift_per_W": 0.0024976376389637526,
+        "thrust_per_W": -2.5060511234150656e-05,
+        "equivalent_g": 1.0671106388010723,
+        "weight_ratio": 0.0021342212776021443,
+        "max_B_mT": 31.77950065157458,
+        "core_peak_bound_T": 0.04494300082690138,
+        "skin_mm": 7.117625434171771,
+        "mesh_cells": 33210,
+        "residual": 8.217390289374924e-14,
+        "energy_error_W": -8.326672684688674e-17,
+        "net_plate_current_A": 1.0509022018951369e-14,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 4.131347297837133,
+        "total_apparent_VA": 7.69085250708226,
+        "total_reactive_var": 6.43906075816211,
+        "terminal_real_W": 4.189871413989532,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.65541268221059,
+        "dc_A": 0.09698776421272064,
+        "driver_loss_W": 0.4655412682210593,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 4.131347297837133,
+        "lift_per_dc_W": 0.0022478738750673776,
+        "flags": [],
+        "passes_screen": true,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0022478738750673776,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ],
+      "coarse_index": 12,
+      "lift_change_fraction": 0.05095610668184026
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "custom",
+        "custom_profile": [
+          4.31,
+          4.23,
+          2.11,
+          0.35,
+          4.79
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 200.0,
+        "phase": 60.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 1.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.007295467192750727,
+        "thrust_N": -0.0017153667028060417,
+        "plate_W": 0.12926811710384067,
+        "copper_W": 4.0,
+        "modeled_W": 4.129268117103841,
+        "lift_per_W": 0.0017667700391098783,
+        "thrust_per_W": -0.0004154166438601605,
+        "equivalent_g": 0.7439306177696489,
+        "weight_ratio": 0.0014878612355392977,
+        "max_B_mT": 25.29016357957683,
+        "core_peak_bound_T": 0.035765692328871654,
+        "skin_mm": 7.117625434171771,
+        "mesh_cells": 33210,
+        "residual": 6.101172345657099e-14,
+        "energy_error_W": 8.326672684688674e-17,
+        "net_plate_current_A": 5.665014060491901e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 3.3039300888744516,
+        "total_apparent_VA": 5.7379885831563495,
+        "total_reactive_var": 3.9444607631463264,
+        "terminal_real_W": 4.129268117103841,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.588075685670934,
+        "dc_A": 0.09558491011814446,
+        "driver_loss_W": 0.45880756856709365,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 3.3039300888744516,
+        "lift_per_dc_W": 0.0015900930351988906,
+        "flags": [],
+        "passes_screen": true,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0015900930351988906,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ],
+      "coarse_index": 15,
+      "lift_change_fraction": 0.0036781333952331293
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "convex",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 1.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.005639813912386741,
+        "thrust_N": -0.004177356411286338,
+        "plate_W": 0.0985579128647782,
+        "copper_W": 4.0,
+        "modeled_W": 4.098557912864778,
+        "lift_per_W": 0.0013760483643976786,
+        "thrust_per_W": -0.001019225908257688,
+        "equivalent_g": 0.5751009684639241,
+        "weight_ratio": 0.0011502019369278482,
+        "max_B_mT": 22.62101123908544,
+        "core_peak_bound_T": 0.03199094088890884,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 33210,
+        "residual": 7.730495040391837e-14,
+        "energy_error_W": 2.0816681711721685e-16,
+        "net_plate_current_A": 6.300424750770819e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.6290228031230467,
+        "total_apparent_VA": 4.7986783422768715,
+        "total_reactive_var": 2.4867068000010475,
+        "terminal_real_W": 4.098557912864778,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.55395323651642,
+        "dc_A": 0.09487402576075875,
+        "driver_loss_W": 0.4553953236516422,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.6290228031230467,
+        "lift_per_dc_W": 0.0012384435279579108,
+        "flags": [],
+        "passes_screen": true,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0012384435279579108,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ],
+      "coarse_index": 2,
+      "lift_change_fraction": 0.011041784415726837
+    },
+    {
+      "settings": {
+        "coils": 4,
+        "pitch": 34.0,
+        "width": 24.0,
+        "shoe": 7.0,
+        "stem_height": 18.0,
+        "curve": 4.0,
+        "shape": "flat",
+        "custom_profile": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "gap": 4.0,
+        "plate_thickness": 4.0,
+        "plate_width": 180.0,
+        "depth": 60.0,
+        "mur": 100.0,
+        "turns": 150,
+        "current": 1.0,
+        "resistance": 2.0,
+        "frequency": 100.0,
+        "phase": 90.0,
+        "direction": 1,
+        "material": "6061 aluminum",
+        "conductivity": 25000000.0,
+        "mesh": 1.0,
+        "padding": 45.0,
+        "mass": 0.5
+      },
+      "metrics": {
+        "lift_N": 0.005429286712693666,
+        "thrust_N": -0.003616169458207565,
+        "plate_W": 0.09514325584756102,
+        "copper_W": 4.0,
+        "modeled_W": 4.095143255847561,
+        "lift_per_W": 0.0013257867609249194,
+        "thrust_per_W": -0.0008830385733255956,
+        "equivalent_g": 0.5536331685839371,
+        "weight_ratio": 0.0011072663371678741,
+        "max_B_mT": 23.12430841477702,
+        "core_peak_bound_T": 0.03270271058067594,
+        "skin_mm": 10.065842420897408,
+        "mesh_cells": 33210,
+        "residual": 8.033361608370015e-14,
+        "energy_error_W": 8.326672684688674e-17,
+        "net_plate_current_A": 3.8049293205617504e-15,
+        "actual_plate_thickness_mm": 4.0,
+        "coil_peak_A": 1.0,
+        "max_coil_voltage_peak_V": 2.662737442710363,
+        "total_apparent_VA": 4.842170897973512,
+        "total_reactive_var": 2.5730568375115292,
+        "terminal_real_W": 4.095143255847561,
+        "terminal_energy_error_W": 0.0
+      },
+      "engineering": {
+        "dc_W": 4.550159173163957,
+        "dc_A": 0.0947949827742491,
+        "driver_loss_W": 0.4550159173163959,
+        "heat_W": 4.0,
+        "end_C": 35.375976601160644,
+        "steady_C": 37.0,
+        "time_constant_s": 300.0,
+        "voltage_limit_V": 40.8,
+        "voltage_peak_V": 2.662737442710363,
+        "lift_per_dc_W": 0.0011932080848324274,
+        "flags": [],
+        "passes_screen": true,
+        "thermal_curve": [
+          {
+            "minutes": 0.0,
+            "temp_C": 25.0
+          },
+          {
+            "minutes": 0.5,
+            "temp_C": 26.141950983568485
+          },
+          {
+            "minutes": 1.0,
+            "temp_C": 27.175230963064216
+          },
+          {
+            "minutes": 1.5,
+            "temp_C": 28.110181351819385
+          },
+          {
+            "minutes": 2.0,
+            "temp_C": 28.95615944757233
+          },
+          {
+            "minutes": 2.5,
+            "temp_C": 29.721632083448398
+          },
+          {
+            "minutes": 3.0,
+            "temp_C": 30.414260366871684
+          },
+          {
+            "minutes": 3.5,
+            "temp_C": 31.040976354503087
+          },
+          {
+            "minutes": 4.0,
+            "temp_C": 31.60805243059334
+          },
+          {
+            "minutes": 4.5,
+            "temp_C": 32.12116408311281
+          },
+          {
+            "minutes": 5.0,
+            "temp_C": 32.585446705942694
+          },
+          {
+            "minutes": 5.5,
+            "temp_C": 33.00554699562305
+          },
+          {
+            "minutes": 6.0,
+            "temp_C": 33.385669457053574
+          },
+          {
+            "minutes": 6.5,
+            "temp_C": 33.72961848359185
+          },
+          {
+            "minutes": 7.0,
+            "temp_C": 34.04083643270072
+          },
+          {
+            "minutes": 7.5,
+            "temp_C": 34.322438078218845
+          },
+          {
+            "minutes": 8.0,
+            "temp_C": 34.577241784064135
+          },
+          {
+            "minutes": 8.5,
+            "temp_C": 34.807797711367186
+          },
+          {
+            "minutes": 9.0,
+            "temp_C": 35.016413341340964
+          },
+          {
+            "minutes": 9.5,
+            "temp_C": 35.20517656932838
+          },
+          {
+            "minutes": 10.0,
+            "temp_C": 35.375976601160644
+          }
+        ]
+      },
+      "score": 0.0011932080848324274,
+      "warnings": [
+        "2D stationary, linear material model; finite-depth return paths, saturation, core/driver losses and moving vehicle dynamics are not modeled.",
+        "Outer boundary may influence force. Repeat with increased padding."
+      ],
+      "coarse_index": 0,
+      "lift_change_fraction": 0.05958305046994848
+    }
+  ],
+  "seed": 42
+}

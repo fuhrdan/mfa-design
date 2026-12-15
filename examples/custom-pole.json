@@ -1,0 +1,35 @@
+{
+  "version": "0.1",
+  "settings": {
+    "coils": 4,
+    "pitch": 34.0,
+    "width": 24.0,
+    "shoe": 7.0,
+    "stem_height": 18.0,
+    "curve": 4.0,
+    "shape": "custom",
+    "custom_profile": [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    "gap": 4.0,
+    "plate_thickness": 4.0,
+    "plate_width": 180.0,
+    "depth": 60.0,
+    "mur": 100.0,
+    "turns": 150,
+    "current": 1.0,
+    "resistance": 2.0,
+    "frequency": 100.0,
+    "phase": 90.0,
+    "direction": 1,
+    "material": "6061 aluminum",
+    "conductivity": 25000000.0,
+    "mesh": 2.0,
+    "padding": 45.0,
+    "mass": 0.5
+  }
+}

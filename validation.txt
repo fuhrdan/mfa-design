@@ -1,0 +1,42 @@
+test_board (test_engineering.EngineeringTests.test_board) ... ok
+test_dc_voltage (test_engineering.EngineeringTests.test_dc_voltage) ... ok
+test_fan_area (test_engineering.EngineeringTests.test_fan_area) ... ok
+test_feedback (test_engineering.EngineeringTests.test_feedback) ... ok
+test_invalid (test_engineering.EngineeringTests.test_invalid) ... ok
+test_losses (test_engineering.EngineeringTests.test_losses) ... ok
+test_optimizer (test_engineering.EngineeringTests.test_optimizer) ... ok
+test_screen (test_engineering.EngineeringTests.test_screen) ... ok
+test_terminal_balance (test_engineering.EngineeringTests.test_terminal_balance) ... ok
+test_thermal (test_engineering.EngineeringTests.test_thermal) ... ok
+test_zero_current (test_engineering.EngineeringTests.test_zero_current) ... ok
+test_zero_leak (test_engineering.EngineeringTests.test_zero_leak) ... ok
+test_current_squared (test_solver.PhysicsTests.test_current_squared) ... ok
+test_dc (test_solver.PhysicsTests.test_dc) ... ok
+test_default_lift (test_solver.PhysicsTests.test_default_lift) ... ok
+test_energy (test_solver.PhysicsTests.test_energy) ... ok
+test_field_shape (test_solver.PhysicsTests.test_field_shape) ... ok
+test_gap (test_solver.PhysicsTests.test_gap) ... ok
+test_geometry (test_solver.PhysicsTests.test_geometry) ... ok
+test_in_phase_symmetry (test_solver.PhysicsTests.test_in_phase_symmetry) ... ok
+test_insulator (test_solver.PhysicsTests.test_insulator) ... ok
+test_invalid (test_solver.PhysicsTests.test_invalid) ... ok
+test_isolated_plate (test_solver.PhysicsTests.test_isolated_plate) ... ok
+test_mesh (test_solver.PhysicsTests.test_mesh) ... ok
+test_residual (test_solver.PhysicsTests.test_residual) ... ok
+test_reverse (test_solver.PhysicsTests.test_reverse) ... ok
+test_single_coil_symmetry (test_solver.PhysicsTests.test_single_coil_symmetry) ... ok
+test_zero_current (test_solver.PhysicsTests.test_zero_current) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.641s
+
+OK
+PASS: HTTP static assets, config, solve, board, optimizer, sweep, invalid input.
+Default 16 candidate search:
+custom 200.0 180.0 0.010464780545998533 0.0022478738750673776 [] 0.05095610668184026
+custom 200.0 60.0 0.007295467192750727 0.0015900930351988906 [] 0.0036781333952331293
+convex 100.0 90.0 0.005639813912386741 0.0012384435279579108 [] 0.011041784415726837
+flat 100.0 90.0 0.005429286712693666 0.0011932080848324274 [] 0.05958305046994848
+PASS: JavaScript syntax (both modules).
+
+Browser smoke test attempted: Chromium navigation blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR); GUI interaction unverified. Windows launcher untested.
